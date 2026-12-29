@@ -11,7 +11,7 @@
 
 ## About
 
-I'm an informatics graduate from Universitas Islam Riau and a cloud development intern at Datacomm Diangraha in Jakarta. Most of my projects put language models or public data to practical use. I like small projects with a clear purpose, readable code, and documentation that gets to the point.
+Most of my projects put language models or public data to practical use. I like small projects with a clear purpose, readable code, and documentation that gets to the point.
 
 **Certifications:** AWS Certified AI Practitioner, AWS Certified Cloud Practitioner
 
@@ -36,7 +36,7 @@ I'm an informatics graduate from Universitas Islam Riau and a cloud development 
         <img src="https://raw.githubusercontent.com/mdaninas/hybrid-quran-theme-rag/HEAD/quranragfrontend/src/assets/preview-desktop.webp" alt="Answer about patience in the Qur'an, with cited verses and a theme map" width="100%">
       </a>
       <h3>Thematic Qur'an Hybrid RAG</h3>
-      <p>Ask about the Qur'an in Indonesian and get an answer with cited verses and a map of related themes. My undergraduate thesis project.</p>
+      <p>Ask about the Qur'an in Indonesian and get an answer with cited verses and a map of related themes.</p>
       <p><sub>Python · FastAPI · Neo4j · Pinecone · React</sub></p>
       <p><a href="https://hybrid-rag-quran.nasution.online">Live site</a> · <a href="https://github.com/mdaninas/hybrid-quran-theme-rag">Code</a></p>
     </td>
