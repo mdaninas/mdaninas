@@ -81,7 +81,7 @@ Most of my projects put language models or public data to practical use. I like 
     <td><strong>Languages</strong></td>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,ts,js,rust&theme=dark">
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Cjs%2Crust&theme=dark">
         <img src="https://skillicons.dev/icons?i=py,ts,js,rust&theme=light" alt="" height="36">
       </picture>
       <br><sub>Python, TypeScript, JavaScript, Rust, SQL</sub>
@@ -91,7 +91,7 @@ Most of my projects put language models or public data to practical use. I like 
     <td><strong>AI and data</strong></td>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark">
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=pytorch%2Ctensorflow%2Csklearn&theme=dark">
         <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=light" alt="" height="36">
       </picture>
       <br><sub>PyTorch, TensorFlow, scikit-learn, LangChain, Neo4j, Pinecone</sub>
@@ -101,7 +101,7 @@ Most of my projects put language models or public data to practical use. I like 
     <td><strong>Web and backend</strong></td>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=fastapi,react,nextjs,postgres,sqlite&theme=dark">
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=fastapi%2Creact%2Cnextjs%2Cpostgres%2Csqlite&theme=dark">
         <img src="https://skillicons.dev/icons?i=fastapi,react,nextjs,postgres,sqlite&theme=light" alt="" height="36">
       </picture>
       <br><sub>FastAPI, React, Next.js, PostgreSQL, SQLite</sub>
@@ -111,7 +111,7 @@ Most of my projects put language models or public data to practical use. I like 
     <td><strong>Cloud and infrastructure</strong></td>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=gcp,aws,docker,kubernetes,terraform,ansible,linux,prometheus,grafana&theme=dark">
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=gcp%2Caws%2Cdocker%2Ckubernetes%2Cterraform%2Cansible%2Clinux%2Cprometheus%2Cgrafana&theme=dark">
         <img src="https://skillicons.dev/icons?i=gcp,aws,docker,kubernetes,terraform,ansible,linux,prometheus,grafana&theme=light" alt="" height="36">
       </picture>
       <br><sub>Google Cloud, AWS, Docker, Kubernetes, Terraform, Ansible, Linux, Prometheus, Grafana</sub>
